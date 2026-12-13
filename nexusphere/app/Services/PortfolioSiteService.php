@@ -13,7 +13,7 @@ use Illuminate\Support\Facades\Validator;
 // ポートフォリオの作成に必要なルールを守るための処理
 class PortfolioSiteService
 {
-    private const TOKEN_LENGTH = 16;
+    private const TOKEN_LENGTH = 22;
     private const EXTERNAL_URL_MAX_LENGTH = 255;
     private const LINK_LABEL_MAX_LENGTH = 30;
 
